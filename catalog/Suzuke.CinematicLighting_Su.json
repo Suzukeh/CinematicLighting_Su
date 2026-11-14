@@ -1,0 +1,79 @@
+{
+  "id": "Suzuke.CinematicLighting_Su",
+  "name": "CinematicLighting_Su",
+  "type": "スクリプト",
+  "summary": "ティール&オレンジの映画風グレードと光をまとめて1効果",
+  "description": "https://raw.githubusercontent.com/Suzukeh/CinematicLighting_Su/main/README.md",
+  "author": "Suzuke",
+  "repoURL": "https://github.com/Suzukeh/CinematicLighting_Su",
+  "latest-version": "v1.0.0",
+  "licenses": [
+    {
+      "type": "MIT",
+      "isCustom": false,
+      "copyrights": [
+        {
+          "years": "2026",
+          "holder": "Suzuke"
+        }
+      ],
+      "licenseBody": null
+    }
+  ],
+  "tags": [
+    "色調整",
+    "カラーグレード",
+    "ブルーム",
+    "ビネット",
+    "レターボックス"
+  ],
+  "dependencies": [],
+  "images": [
+    {
+      "thumbnail": "./image/Suzuke.CinematicLighting_Su_thumbnail.png",
+      "infoImg": [
+        "./image/Suzuke.CinematicLighting_Su_preview.png"
+      ]
+    }
+  ],
+  "installer": {
+    "source": {
+      "github": {
+        "owner": "Suzukeh",
+        "repo": "CinematicLighting_Su",
+        "pattern": "^CinematicLighting_Su-v.*\\.zip$"
+      }
+    },
+    "install": [
+      {
+        "action": "download"
+      },
+      {
+        "action": "extract"
+      },
+      {
+        "action": "copy",
+        "from": "{tmp}/Script/シネマティックライティング_Su.anm2",
+        "to": "{scriptsDir}/CinematicLighting_Su"
+      }
+    ],
+    "uninstall": [
+      {
+        "action": "delete",
+        "path": "{scriptsDir}/CinematicLighting_Su/シネマティックライティング_Su.anm2"
+      }
+    ]
+  },
+  "version": [
+    {
+      "version": "v1.0.0",
+      "release_date": "2026-11-14",
+      "file": [
+        {
+          "path": "{scriptsDir}/CinematicLighting_Su/シネマティックライティング_Su.anm2",
+          "XXH3_128": "82d3f613a21aec0d37340aaa8040d574"
+        }
+      ]
+    }
+  ]
+}
