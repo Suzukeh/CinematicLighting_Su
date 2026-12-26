@@ -37,5 +37,4 @@ YouTube 風のシネマティックな色と光を、AviUtl2 のフィルタ効�
 - 色温度は R/B ゲインの簡易方式です（白色点の移動まではしません）
 - 出力（動画書き出し）とグループ制御は未検証です
 
-詳しくは [README](https://github.com/Suzukeh/CinematicLighting_Su#readme) と
-[docs/usage.md](https://github.com/Suzukeh/CinematicLighting_Su/blob/main/docs/usage.md) を参照してください。
+詳しくは [README](https://github.com/Suzukeh/CinematicLighting_Su#readme) を参照してください。
